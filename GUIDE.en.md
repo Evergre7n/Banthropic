@@ -13,7 +13,7 @@ The sign stays. The gate stays open. Everyone may use the Work on equal terms, i
 
 Banthropic 1.0 is independently published. It has not been approved by the Open Source Initiative. Discussing or sharing the license text does not license your project. A rights holder must explicitly identify the material it covers. Check the scope of your authority, including any contributions and necessary patent claims, before doing so. Future releases do not automatically replace this version.
 
-The two plain-text editions are equally authoritative. Supply either one in full, including both lines of the sign and the rest of its preamble. Keep the notices for your own Work in a separate place. The guides, artwork and examples are outside the License. Displaying the horse mark is optional.
+The two plain-text editions are equally authoritative. Supply either one in full, including both lines of the sign and the rest of its preamble. Keep the notices for your own Work in a separate place. The original guides and examples in this repository are licensed under [Banthropic 1.0](LICENSE). They do not form part of its terms. Section 12 governs copying the license text. Artwork is excluded and displaying the mark is optional. See [NOTICE.md](NOTICE.md).
 
 ## Mark the covered files
 
